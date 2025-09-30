@@ -1,0 +1,87 @@
+name: e_commerce
+description: "A new Flutter project."
+
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+#     packages
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # utility package
+
+  #Icons
+  cupertino_icons: ^1.0.8
+  iconsax_flutter: ^1.0.1
+
+  # state management
+  get: ^4.7.2
+  http: ^1.5.0
+  intl: ^0.20.2
+  logger: ^2.6.1
+  url_launcher: ^6.3.2
+  get_storage: ^2.1.1
+  flutter_native_splash: ^2.4.6
+  smooth_page_indicator: ^1.2.1
+  carousel_slider: ^5.1.1
+
+  # product Specific
+
+# packages end
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logos/
+    - assets/icons/brands/
+    - assets/images/
+    - assets/images/on_boarding_images/searching.gif
+    - assets/images/on_boarding_images/giphy-unscreen.gif
+    - assets/images/on_boarding_images/cart.gif
+    - assets/images/on_boarding_images/diliver.gif
+    - assets/images/animations/sammy-line-man-receives-a-mail.png
+    - assets/images/animations/sammy-line-sucess.png
+    - assets/icons/categories/icons8-smartphone-64.png
+    - assets/icons/categories/icons8-bowling-64.png
+    - assets/icons/categories/icons8-shoes-64.png
+    - assets/images/banners/promo-banner-1.png
+    - assets/images/banners/promo-banner-2.png
+    - assets/images/banners/promo-banner-3.png
+    - assets/images/products/nike-shoes.png
+    - assets/images/products/NikeAirJOrdonOrange.png
+    - assets/images/products/NikeAirJOrdonBlackRed.png
+    - assets/images/brands/nike.png
+    - assets/images/brands/Adidas-Logo.png
+    - assets/images/brands/kenwood.png
+    - assets/images/brands/puma.png
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 800
